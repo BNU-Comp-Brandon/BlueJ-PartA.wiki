@@ -1,5 +1,5 @@
 # App05: Product Stock Application (with console based UI)
-*Students need to take a copy of this wiki page for their documentation, See [Wiki Documentation](https://github.com/NicholasDay1992/BNU-CO452-S2-BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
+See [Wiki Documentation](https://github.com/NicholasDay1992/BNU-CO452-S2-BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
 ## Description
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the Stock Manager which contained a list of products that were being stocked and sold.
 
@@ -42,13 +42,11 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
-*The student must replace this UML diagram with their own class diagram!*
-
 ![UML: Class Diagram](https://github.com/BNU-Comp-Brandon/BlueJ-PartA/blob/master/images/WikiImage3.PNG)   
 ## Testing
 
 ### Black Box Testing (10 marks)
-*The student must complete the following black box tests.  The actual product name and id can be changed*
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product |  Name = "PS1" | Product added | Product Added |Added element to stock |
@@ -70,8 +68,6 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 17 | Low Stock | amount = 2 | 3 Products Listed |3 products Listed  | |
 
 *Rename should have been added, and rename with a blank name*
-
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
 [Tests 1 to 7.txt]()   
 [Tests 8 to 17.txt]()   
