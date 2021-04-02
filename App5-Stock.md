@@ -56,7 +56,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 03 | Add Product |  Name = "PS3" | Product added | Product Added |Added element to stock |
 | 04 | Add Product |  Name = "PS4" | Product added | Product Added |Added element to stock |
 | 05 | Add Product |  Name = "Book1" | Product added |Product Added  |Added element to stock |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
+| 06 | Add multiple | name = "2" | Ask for number of products to be added |Ask for number of products to be added  | The program ask the user how many products they would like to add if they enter 2 |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
