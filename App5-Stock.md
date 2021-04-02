@@ -57,17 +57,17 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 04 | Add Product |  Name = "PS4" | Product added | Product Added |Added element to stock |
 | 05 | Add Product |  Name = "Book1" | Product added |Product Added  |Added element to stock |
 | 06 | Add multiple | name = "2" | Ask for number of products to be added |Ask for number of products to be added  | The program ask the user how many products they would like to add if they enter 2 |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
+| 07 | Add Product<br/>(blank name) | name = "" | Error Message | No message |No error message because I changed the way the input works when dealing with chars |
+| 08 | Remove Product | id = 113| Product removed |Product removed  |Element is removed from the stock |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |Error Message  |if Id can not be found in the list a error message is output |
+| 10 | Print All Products | Print All Products | All Products printed | All Products printed | |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |quantity = 8  | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Error Message | |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |quantity 6  |Selling will take away a product from the stock |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |Error Message  | |   
+| 16 | Search Product | name = "PS" | 4 Product Listed | 4 Product Listed | |
+| 17 | Low Stock | amount = 2 | 3 Products Listed |3 products Listed  | |
 
 *Rename should have been added, and rename with a blank name*
 
